@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oi, eu sou Elô</title>
+<meta name="description" content="elos: um jogo de conectar cores, sem anúncio e sem vidas, em que a Elô torce por você e conta histórias. Página de suporte.">
+<link rel="icon" href="/elos/img/icone.png">
+<style>
+  :root {
+    --paper: #F8F5F0;
+    --ink: #38352F;
+    --ink-soft: #8C877F;
+    --card: #ffffff;
+    --line: #E8E2D8;
+    --coral: #E8837A;
+    --coral-soft: #FBDDD7;
+    --blue: #6FB3D2;
+    --pill: #F1EEE8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #24211C;
+      --ink: #F4EFE8;
+      --ink-soft: #B3ADA4;
+      --card: #2E2A25;
+      --line: #3F3A33;
+      --coral: #E8837A;
+      --coral-soft: #4A3532;
+      --blue: #6FB3D2;
+      --pill: #3A342E;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4.5rem;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  .top {
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    margin-bottom: 1.75rem;
+  }
+  .home { color: var(--ink-soft); text-decoration: none; font-size: 0.9rem; }
+  .lang {
+    display: flex; gap: 0.35rem;
+  }
+  .lang button {
+    border: 1px solid var(--line); background: var(--card); color: var(--ink-soft);
+    border-radius: 999px; padding: 0.25rem 0.7rem; font: inherit; font-size: 0.8rem; cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] { background: var(--coral-soft); color: var(--ink); border-color: transparent; }
+  .hero { display: flex; gap: 1rem; align-items: center; }
+  .hero img { width: 72px; height: 72px; border-radius: 18px; }
+  h1 { font-size: 2rem; line-height: 1.15; margin: 0; letter-spacing: -0.03em; font-weight: 600; }
+  .sub { color: var(--ink-soft); margin: 0.2rem 0 0; }
+  .lede {
+    background: var(--coral-soft); border-radius: 1.15rem; padding: 1rem 1.15rem; margin: 1.5rem 0 0;
+  }
+  h2 { font-size: 1.1rem; margin: 2.1rem 0 0.5rem; letter-spacing: -0.01em; }
+  p { margin: 0.6rem 0; }
+  ul { padding-left: 1.15rem; margin: 0.4rem 0; }
+  li { margin: 0.3rem 0; }
+  a { color: var(--coral); text-underline-offset: 2px; }
+  .shots {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 1.25rem 0 0;
+  }
+  .shots img {
+    width: 100%; border-radius: 1rem; border: 1px solid var(--line); background: var(--card);
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 1.15rem;
+    padding: 1rem 1.15rem; margin: 0.75rem 0 0;
+  }
+  .links { display: flex; flex-wrap: wrap; gap: 0.75rem 1.1rem; margin-top: 0.4rem; }
+  footer {
+    margin-top: 2.75rem; padding-top: 1.2rem; border-top: 1px solid var(--line);
+    color: var(--ink-soft); font-size: 0.88rem; text-align: center;
+  }
+  [data-lang="en"] { display: none; }
+  html[lang="en"] [data-lang="pt"] { display: none; }
+  html[lang="en"] [data-lang="en"] { display: revert; }
+  html[lang="en"] p[data-lang="en"],
+  html[lang="en"] h1[data-lang="en"],
+  html[lang="en"] h2[data-lang="en"],
+  html[lang="en"] ul[data-lang="en"],
+  html[lang="en"] footer[data-lang="en"] { display: block; }
+  html[lang="en"] .hero h1[data-lang="en"] { display: block; }
+  @media (max-width: 640px) {
+    .shots { grid-template-columns: 1fr 1fr; }
+    .shots img:last-child { display: none; }
+    h1 { font-size: 1.7rem; }
+  }
+</style>
+</head>
+<body>
+  <main>
+    <div class="top">
+      <a class="home" href="/">@caroljardims</a>
+      <div class="lang" role="group" aria-label="idioma">
+        <button type="button" data-set-lang="pt" aria-pressed="true">pt</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">en</button>
+      </div>
+    </div>
+
+    <div class="hero">
+      <img src="/elos/img/icone.png" width="72" height="72" alt="">
+      <div>
+        <h1 data-lang="pt">oi, eu sou Elô</h1>
+        <h1 data-lang="en">hi, I’m Elô</h1>
+        <p class="sub" data-lang="pt">o jogo de conectar cores, no iPhone e no Android</p>
+        <p class="sub" data-lang="en">the matching-colors puzzle, on iPhone and Android</p>
+      </div>
+    </div>
+
+    <p class="lede" data-lang="pt">oi! eu sou a Elô. que bom que você chegou. o elos é um jogo de conectar miçangas da mesma cor. eu moro dentro dele, torço por você e conto histórias. não tem anúncio, não tem vida e não tem nada pra comprar.</p>
+    <p class="lede" data-lang="en">hi! I’m Elô. I’m glad you made it. elos is a game about connecting beads of the same color. I live inside it, I cheer for you, and I tell stories. No ads, no lives, nothing to buy.</p>
+
+    <div class="shots">
+      <img src="/elos/img/tutorial.png" alt="a Elô se apresenta na primeira fase">
+      <img src="/elos/img/mapa.png" alt="o mapa de fases">
+      <img src="/elos/img/elo.png" alt="a tela da Elô, com os números e as histórias">
+    </div>
+
+    <h2 data-lang="pt">como se joga</h2>
+    <h2 data-lang="en">how to play</h2>
+    <ul data-lang="pt">
+      <li>arrasta o dedo por miçangas iguais que estão coladas. isso é uma conexão.</li>
+      <li>se o traço fecha um laço, isso é um elo: todas as miçangas daquela cor somem.</li>
+      <li>cada fase tem metas e um número de jogadas. zerou as metas a tempo, a fase é sua.</li>
+      <li>perdeu, tenta de novo na hora. as fases não acabam.</li>
+    </ul>
+    <ul data-lang="en">
+      <li>drag across matching beads that touch. that is a connection.</li>
+      <li>if the path closes a loop, that is a link: every bead of that color leaves the board.</li>
+      <li>each level has goals and a limited number of moves. clear the goals in time, and the level is yours.</li>
+      <li>if you miss, you try again right away. the levels do not run out.</li>
+    </ul>
+
+    <h2 data-lang="pt">suporte</h2>
+    <h2 data-lang="en">support</h2>
+    <div class="card">
+      <p data-lang="pt">se uma fase travou, uma fala minha ficou estranha, ou você só quer contar como foi, escreve pra Carol. o jogo guarda o progresso no seu aparelho; se o app for apagado, esse progresso vai junto.</p>
+      <p data-lang="en">if a level got stuck, one of my lines felt off, or you just want to say how it went, write to Carol. the game keeps progress on your device; if the app is deleted, that progress goes with it.</p>
+      <p>
+        <a href="mailto:caroljardims@gmail.com?subject=elos">caroljardims@gmail.com</a>
+      </p>
+    </div>
+
+    <h2 data-lang="pt">privacidade</h2>
+    <h2 data-lang="en">privacy</h2>
+    <p data-lang="pt">o elos não pede conta, não mostra anúncio e não manda o seu progresso pra ninguém. o que fica no aparelho, e o que nunca sai sozinho, está na política.</p>
+    <p data-lang="en">elos does not ask for an account, does not show ads, and does not send your progress to anyone. what stays on the device, and what never leaves on its own, is in the policy.</p>
+    <p class="links">
+      <a href="/elos/privacy" data-lang="pt">política de privacidade</a>
+      <a href="/elos/privacy" data-lang="en">privacy policy</a>
+    </p>
+
+    <footer data-lang="pt">
+      gostou? <a href="/pix">me pague um café via Pix</a> ou
+      <a href="https://buymeacoffee.com/caroljardims" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a> ☕
+    </footer>
+    <footer data-lang="en">
+      liked it? <a href="/pix">buy me a coffee via Pix</a> or
+      <a href="https://buymeacoffee.com/caroljardims" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a> ☕
+    </footer>
+  </main>
+  <script>
+    const buttons = document.querySelectorAll("[data-set-lang]");
+    function setLang(lang) {
+      document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+      document.title = lang === "en" ? "hi, I’m Elô" : "oi, eu sou Elô";
+      buttons.forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.setLang === lang)));
+      try { localStorage.setItem("elos-lang", lang); } catch (e) {}
+    }
+    buttons.forEach((btn) => btn.addEventListener("click", () => setLang(btn.dataset.setLang)));
+    const saved = (() => { try { return localStorage.getItem("elos-lang"); } catch (e) { return null; } })();
+    if (saved === "en" || (!saved && navigator.language && !navigator.language.toLowerCase().startsWith("pt"))) setLang("en");
+  </script>
+</body>
+</html>

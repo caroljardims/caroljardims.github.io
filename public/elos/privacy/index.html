@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de privacidade — oi, eu sou Elô</title>
+    <meta
+      name="description"
+      content="Política de privacidade do elos: o progresso fica no aparelho. Sem conta, sem anúncio, sem analytics e sem envio de dados para a desenvolvedora."
+    />
+    <link rel="icon" href="/elos/img/icone.png" />
+    <style>
+      :root {
+        --paper: #F8F5F0;
+        --card: #ffffff;
+        --soft: #FBDDD7;
+        --line: #E8E2D8;
+        --ink: #38352F;
+        --muted: #8C877F;
+        --coral: #E8837A;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #24211C;
+          --card: #2E2A25;
+          --soft: #4A3532;
+          --line: #3F3A33;
+          --ink: #F4EFE8;
+          --muted: #B3ADA4;
+          --coral: #E8837A;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 2.5rem 1.25rem 4.5rem;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", system-ui, sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      main { max-width: 42rem; margin: 0 auto; }
+      .top {
+        display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+        margin-bottom: 1.25rem;
+      }
+      .mark {
+        display: inline-flex; align-items: center; gap: 0.55rem;
+        color: var(--ink); font-weight: 600; letter-spacing: -0.01em; text-decoration: none;
+      }
+      .mark img { width: 28px; height: 28px; border-radius: 8px; }
+      .lang { display: flex; gap: 0.35rem; }
+      .lang button {
+        border: 1px solid var(--line); background: var(--card); color: var(--muted);
+        border-radius: 999px; padding: 0.25rem 0.7rem; font: inherit; font-size: 0.8rem; cursor: pointer;
+      }
+      .lang button[aria-pressed="true"] { background: var(--soft); color: var(--ink); border-color: transparent; }
+      h1 { font-size: 1.9rem; line-height: 1.2; margin: 0.75rem 0 0.25rem; letter-spacing: -0.02em; }
+      h2 { font-size: 1.1rem; margin: 2.25rem 0 0.5rem; letter-spacing: -0.01em; }
+      .updated { color: var(--muted); font-size: 0.85rem; margin: 0 0 2rem; }
+      .lede {
+        background: var(--soft); border-radius: 0.9rem; padding: 1rem 1.15rem; margin: 1.5rem 0 0;
+      }
+      ul { padding-left: 1.15rem; }
+      li { margin: 0.35rem 0; }
+      a { color: var(--coral); text-underline-offset: 2px; }
+      footer {
+        margin-top: 3rem; padding-top: 1.25rem;
+        border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem;
+      }
+      [data-lang="en"] { display: none; }
+      html[lang="en"] [data-lang="pt"] { display: none; }
+      html[lang="en"] [data-lang="en"] { display: revert; }
+      html[lang="en"] h1[data-lang="en"],
+      html[lang="en"] h2[data-lang="en"],
+      html[lang="en"] p[data-lang="en"],
+      html[lang="en"] ul[data-lang="en"],
+      html[lang="en"] footer[data-lang="en"],
+      html[lang="en"] div[data-lang="en"] { display: block; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="top">
+        <a class="mark" href="/elos">
+          <img src="/elos/img/icone.png" width="28" height="28" alt="" />
+          elos
+        </a>
+        <div class="lang" role="group" aria-label="idioma">
+          <button type="button" data-set-lang="pt" aria-pressed="true">pt</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">en</button>
+        </div>
+      </div>
+
+      <div data-lang="pt">
+        <h1>Política de privacidade</h1>
+        <p class="updated">Atualizada em 23 de dezembro de 2026</p>
+
+        <p>
+          Esta política vale para o aplicativo <strong>oi, eu sou Elô</strong> (elos),
+          no iPhone e no Android, feito por Carol Jardim. O jogo é um puzzle de
+          conectar miçangas da mesma cor, com a Elô conversando durante as fases.
+        </p>
+
+        <div class="lede">
+          <strong>O elos não coleta dados pessoais e não os envia para a desenvolvedora.</strong>
+          Não há conta, servidor, anúncio, analytics nem rastreamento. O progresso
+          da partida fica no seu aparelho.
+        </div>
+
+        <h2>O que fica no aparelho</h2>
+        <p>
+          Para o jogo continuar de onde você parou, o aplicativo guarda, só no
+          aparelho:
+        </p>
+        <ul>
+          <li>o progresso das fases e o que o tutorial já ensinou</li>
+          <li>se o chat da Elô está ligado nas fases</li>
+          <li>os seus números: conexões, elos, maior conexão e fases concluídas</li>
+          <li>as falas da Elô que você já viu, e o histórico dessa conversa</li>
+          <li>no iPhone, também um registro local de como cada fase foi jogada: vitórias, derrotas, abandonos e jogadas que sobraram</li>
+        </ul>
+        <p>
+          Nada disso inclui nome, e-mail, telefone, localização, contatos, fotos,
+          microfone ou identificador de publicidade. O jogo não pede essas
+          permissões. No Android, a única permissão é a vibração.
+        </p>
+
+        <h2>O que o aplicativo não faz</h2>
+        <ul>
+          <li>Não envia dados para a desenvolvedora nem para terceiros.</li>
+          <li>Não usa analytics, relatório de falha, perfil nem publicidade.</li>
+          <li>Não vende nem compartilha dados.</li>
+          <li>Não cria conta e não pede login.</li>
+          <li>No Android, o aplicativo não pede permissão de internet.</li>
+        </ul>
+
+        <h2>Copiar meus números</h2>
+        <p>
+          Na tela da Elô existe o botão <strong>copiar meus números</strong>.
+          Se você tocar nele, o jogo coloca um resumo dos seus números na área
+          de transferência do aparelho. No iPhone, esse resumo pode incluir
+          como cada fase foi jogada. O aplicativo não envia esse texto. O que
+          você colar depois, numa conversa ou em outro app, é escolha sua.
+        </p>
+
+        <h2>Backup do sistema</h2>
+        <p>
+          O iPhone e o Android podem incluir os dados de um app no backup do
+          aparelho (iCloud ou backup do Google), se essa opção estiver ligada
+          na sua conta. Esse backup fica com a Apple ou com o Google, nas
+          regras deles. A desenvolvedora não tem acesso a ele.
+        </p>
+
+        <h2>Como apagar</h2>
+        <p>
+          Não há conta para encerrar. Para apagar o que o jogo guardou, apague
+          o aplicativo. No Android, também dá para limpar os dados do app nas
+          configurações do sistema. Um backup antigo do aparelho ainda pode
+          guardar uma cópia, até você apagar esse backup.
+        </p>
+
+        <h2>Crianças</h2>
+        <p>
+          O elos não coleta informação pessoal de ninguém, inclusive de crianças.
+        </p>
+
+        <h2>Mudanças</h2>
+        <p>
+          Se esta política mudar, a versão nova será publicada nesta página,
+          com outra data.
+        </p>
+
+        <h2>Contato</h2>
+        <p>
+          Dúvidas:
+          <a href="mailto:caroljardims@gmail.com?subject=elos">caroljardims@gmail.com</a>
+          ou a <a href="/elos">página do jogo</a>.
+        </p>
+
+        <footer>
+          <a href="/elos">elos</a> ·
+          <a href="/elos/privacy">privacidade</a><br />
+          Gostou? <a href="/pix">Me pague um café via Pix</a> ou
+          <a href="https://buymeacoffee.com/caroljardims" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a> ☕
+        </footer>
+      </div>
+
+      <div data-lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated 23 December 2026</p>
+
+        <p>
+          This policy covers the app <strong>oi, eu sou Elô</strong> (elos), on
+          iPhone and Android, made by Carol Jardim. It is a puzzle about
+          connecting beads of the same color, with Elô chatting during the levels.
+        </p>
+
+        <div class="lede">
+          <strong>elos does not collect personal data and does not send it to the developer.</strong>
+          There is no account, no server, no ads, no analytics, and no tracking.
+          Game progress stays on your device.
+        </div>
+
+        <h2>What stays on the device</h2>
+        <p>
+          So the game can continue where you left off, the app stores, on the
+          device only:
+        </p>
+        <ul>
+          <li>level progress, and what the tutorial has already taught</li>
+          <li>whether Elô’s chat is on during levels</li>
+          <li>your numbers: connections, links, longest connection, and levels cleared</li>
+          <li>the lines from Elô you have already seen, and the history of that conversation</li>
+          <li>on iPhone, also a local record of how each level was played: wins, losses, abandons, and leftover moves</li>
+        </ul>
+        <p>
+          None of this includes a name, email, phone number, location, contacts,
+          photos, microphone, or advertising identifier. The game does not ask
+          for those permissions. On Android, the only permission is vibration.
+        </p>
+
+        <h2>What the app does not do</h2>
+        <ul>
+          <li>It does not send data to the developer or to any third party.</li>
+          <li>It does not use analytics, crash reporting, profiling, or advertising.</li>
+          <li>It does not sell or share data.</li>
+          <li>It does not create an account or ask you to sign in.</li>
+          <li>On Android, the app does not request internet permission.</li>
+        </ul>
+
+        <h2>Copy my numbers</h2>
+        <p>
+          Elô’s screen has a <strong>copy my numbers</strong> button. If you tap
+          it, the game puts a summary of your numbers on the device clipboard.
+          On iPhone, that summary can include how each level was played. The
+          app does not send that text. Whatever you paste afterwards, into a
+          chat or another app, is your choice.
+        </p>
+
+        <h2>System backup</h2>
+        <p>
+          iPhone and Android may include an app’s data in the device backup
+          (iCloud or Google backup), if that option is on for your account.
+          That backup stays with Apple or Google, under their rules. The
+          developer cannot access it.
+        </p>
+
+        <h2>How to delete</h2>
+        <p>
+          There is no account to close. To delete what the game stored, delete
+          the app. On Android, you can also clear the app’s data in system
+          settings. An older device backup may still hold a copy until you
+          delete that backup.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          elos does not collect personal information from anyone, including children.
+        </p>
+
+        <h2>Changes</h2>
+        <p>
+          If this policy changes, the new version will be published on this
+          page with a new date.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions:
+          <a href="mailto:caroljardims@gmail.com?subject=elos">caroljardims@gmail.com</a>
+          or the <a href="/elos">game page</a>.
+        </p>
+
+        <footer>
+          <a href="/elos">elos</a> ·
+          <a href="/elos/privacy">privacy</a><br />
+          Liked it? <a href="/pix">Buy me a coffee via Pix</a> or
+          <a href="https://buymeacoffee.com/caroljardims" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a> ☕
+        </footer>
+      </div>
+    </main>
+    <script>
+      const buttons = document.querySelectorAll("[data-set-lang]");
+      function setLang(lang) {
+        document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+        document.title = lang === "en"
+          ? "Privacy Policy — oi, eu sou Elô"
+          : "Política de privacidade — oi, eu sou Elô";
+        buttons.forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.setLang === lang)));
+        try { localStorage.setItem("elos-lang", lang); } catch (e) {}
+      }
+      buttons.forEach((btn) => btn.addEventListener("click", () => setLang(btn.dataset.setLang)));
+      const saved = (() => { try { return localStorage.getItem("elos-lang"); } catch (e) { return null; } })();
+      if (saved === "en" || (!saved && navigator.language && !navigator.language.toLowerCase().startsWith("pt"))) setLang("en");
+    </script>
+  </body>
+</html>
