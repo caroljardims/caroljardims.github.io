@@ -384,7 +384,7 @@ h1,h2,h3,h4 {
 /* Polaroid layout */
 .polaroid-stage {
   position: relative;
-  min-height: 2160px;
+  min-height: 2440px;
   margin-top: 20px;
 }
 .polaroid {
@@ -465,6 +465,7 @@ h1,h2,h3,h4 {
 .polaroid:nth-child(6) { top: 1080px; left: 480px; transform: rotate(2deg);  z-index: 3; }
 .polaroid:nth-child(7) { top: 1300px; left: 150px; transform: rotate(-4deg); z-index: 2; }
 .polaroid:nth-child(8) { top: 1580px; left: 520px; transform: rotate(3deg);  z-index: 3; }
+.polaroid:nth-child(9) { top: 1880px; left: 120px; transform: rotate(-3deg); z-index: 2; }
 
 /* Tape */
 .polaroid::before {
@@ -483,6 +484,7 @@ h1,h2,h3,h4 {
 .polaroid:nth-child(6)::before { transform: translateX(-50%) rotate(2deg); background: rgba(74,139,124,.4); }
 .polaroid:nth-child(7)::before { transform: translateX(-50%) rotate(-4deg); background: rgba(26,26,26,.3); }
 .polaroid:nth-child(8)::before { transform: translateX(-50%) rotate(3deg); background: rgba(168,72,42,.35); }
+.polaroid:nth-child(9)::before { transform: translateX(-50%) rotate(-3deg); background: rgba(232,131,122,.45); }
 
 /* thumb backgrounds */
 .thumb-peachy   { background: linear-gradient(135deg, #F5D9BE 0%, #F0B48A 100%); }
@@ -493,6 +495,7 @@ h1,h2,h3,h4 {
 .thumb-bombolao { background: linear-gradient(135deg, #4A8B7C 0%, #2E5F52 100%); color: var(--cream); }
 .thumb-cah      { background: linear-gradient(135deg, #1A1A1A 0%, #3A3A3A 100%); color: #FBEFDB; }
 .thumb-saver    { background: linear-gradient(135deg, #FBEFDB 0%, #E8C9A5 100%); color: var(--sienna); }
+.thumb-elos     { background: linear-gradient(135deg, #FBDDD7 0%, #E8837A 100%); color: #FFF7F2; }
 
 /* Grid layout (alt) */
 .grid-layout {
@@ -1222,6 +1225,35 @@ h1,h2,h3,h4 {
           <span class="tag">Local-first</span>
         </div>
       </article>
+
+      <!-- elos / Elô -->
+      <article class="polaroid" style="cursor:pointer;" onclick="window.location.href='/elos'">
+        <div class="thumb thumb-elos">
+          <svg viewBox="0 0 200 140" style="width:100%;height:100%;">
+            <rect width="200" height="140" fill="#F8F5F0"></rect>
+            <path d="M68 44 L126 44 L126 96 L68 96 Z" fill="none" stroke="#E8837A" stroke-width="7"
+              stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="68" cy="44" r="12" fill="#E8837A"></circle>
+            <circle cx="126" cy="44" r="12" fill="#E8837A"></circle>
+            <circle cx="126" cy="96" r="12" fill="#E8837A"></circle>
+            <circle cx="68" cy="96" r="12" fill="#E8837A"></circle>
+            <circle cx="36" cy="30" r="10" fill="#6FB3D2"></circle>
+            <circle cx="162" cy="112" r="10" fill="#6FB3D2"></circle>
+            <circle cx="166" cy="34" r="9" fill="#D99A3D"></circle>
+            <circle cx="34" cy="108" r="9" fill="#D99A3D"></circle>
+          </svg>
+        </div>
+        <div class="caption">
+          <h3>elos</h3>
+          <span class="price" data-en="free" data-pt="grátis">grátis</span>
+        </div>
+        <p class="desc" data-en="A puzzle about linking beads of the same colour, with Elô living inside it: she cheers you on and tells stories between levels. No ads, no lives to wait for, nothing to buy." data-pt="Jogo de conectar miçangas da mesma cor, com a Elô morando dentro dele: ela torce por você e conta histórias entre uma fase e outra. Sem anúncio, sem vida pra esperar, sem nada pra comprar.">Jogo de conectar miçangas da mesma cor, com a Elô morando dentro dele: ela torce por você e conta histórias entre uma fase e outra. Sem anúncio, sem vida pra esperar, sem nada pra comprar.</p>
+        <div class="tags">
+          <span class="tag">iPhone</span>
+          <span class="tag">Android</span>
+          <span class="tag">Game</span>
+        </div>
+      </article>
     </div>
 
     <!-- GRID (alt layout) -->
@@ -1288,6 +1320,14 @@ h1,h2,h3,h4 {
           <h3><span data-en="Necessair" data-pt="Necessair">Necessair</span> <span class="price" data-en="free" data-pt="grátis">grátis</span></h3>
           <p class="desc" data-en="Browser extension that saves articles, selections and images somewhere that is yours. Local first, no account, syncs through your own Drive. 🔖" data-pt="Extensão de navegador que guarda artigos, trechos e imagens num lugar que é seu. Salva local, sem conta, sincroniza pelo seu próprio Drive. 🔖">Extensão de navegador que guarda artigos, trechos e imagens num lugar que é seu. Salva local, sem conta, sincroniza pelo seu próprio Drive. 🔖</p>
           <div class="tags"><span class="tag">Extensão</span><span class="tag">Tool</span><span class="tag">Local-first</span></div>
+        </div>
+      </article>
+      <article class="grid-card" style="cursor:pointer;" onclick="window.location.href='/elos'">
+        <div class="thumb thumb-elos">elos.</div>
+        <div class="body">
+          <h3>elos <span class="price" data-en="free" data-pt="grátis">grátis</span></h3>
+          <p class="desc" data-en="Link beads of the same colour and the whole colour leaves the board. Elô lives inside, cheering and telling stories. 🔮" data-pt="Conecte miçangas da mesma cor e a cor inteira some do tabuleiro. A Elô mora lá dentro, torcendo e contando histórias. 🔮">Conecte miçangas da mesma cor e a cor inteira some do tabuleiro. A Elô mora lá dentro, torcendo e contando histórias. 🔮</p>
+          <div class="tags"><span class="tag">iPhone</span><span class="tag">Android</span><span class="tag">Game</span></div>
         </div>
       </article>
     </div>
@@ -1364,6 +1404,15 @@ h1,h2,h3,h4 {
           <p class="desc" data-en="Browser extension that saves what you want to come back to. Local first, no account, your own Drive." data-pt="Extensão de navegador que guarda o que você quer reler. Salva local, sem conta, no seu próprio Drive.">Extensão de navegador que guarda o que você quer reler. Salva local, sem conta, no seu próprio Drive.</p>
         </div>
         <div class="tags">Extensão · Tool · Local-first</div>
+        <div class="price" data-en="free" data-pt="grátis">grátis</div>
+      </div>
+      <div class="list-row" style="cursor:pointer;" onclick="window.location.href='/elos'">
+        <span class="num">09</span>
+        <div>
+          <h3>elos</h3>
+          <p class="desc" data-en="Link beads of the same colour, with Elô cheering from inside. No ads, no lives, nothing to buy." data-pt="Conectar miçangas da mesma cor, com a Elô torcendo de dentro. Sem anúncio, sem vida, sem nada pra comprar.">Conectar miçangas da mesma cor, com a Elô torcendo de dentro. Sem anúncio, sem vida, sem nada pra comprar.</p>
+        </div>
+        <div class="tags">iPhone · Android · Game</div>
         <div class="price" data-en="free" data-pt="grátis">grátis</div>
       </div>
     </div>
